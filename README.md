@@ -1,80 +1,76 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/XygKjqTN)
+# 📝 Flutter To-Do App (BLoC)
 
-## 🧩 **Flutter Assignment – Applying BLoC Concepts**
-
-### 🎯 **Objective**
-
-Learn how to use the **BLoC (Business Logic Component)** pattern to separate business logic from the UI, and manage state changes through **Events** and **States**.
+A simple To-Do list app built using **Flutter** and **BLoC (Business Logic Component)** pattern.  
+The app allows users to add and delete tasks in a seameless way using Icons for deleting and a textfield with a button for adding.
 
 ---
 
-### 📱 **App Idea**
+## 📁 Project Structure
 
-Create a simple **“To-Do List BLoC App”** that allows users to:
+```
+lib/
+│
+├── main.dart
+│
+└── features/
+    └── todo/
+        ├── bloc/
+        │   ├── todo_bloc_bloc.dart
+        │   ├── todo_bloc_event.dart
+        │   └── todo_bloc_state.dart
+        │
+        └── screen/
+            └── todo_screen.dart
+```
 
-* Display a list of to-do tasks.
-* **Add new tasks** using a text input and button.
-* **Remove tasks** from the list.
-* Show a message when the list is empty.
-
----
-
-### 🧠 **Student Requirements**
-
-1. Create a new Flutter project named:
-
-   ```
-   todo_bloc_app
-   ```
-
-2. Add the following dependency:
-
-   ```yaml
-   flutter_bloc: ^8.1.3
-   ```
-
-3. Inside the `lib` folder, create a directory named `bloc` containing:
-
-   * `todo_bloc.dart`
-   * `todo_event.dart`
-   * `todo_state.dart`
-
-4. Set up the BLoC so that:
-
-   * It holds a list of tasks (`List<String>`).
-   * It can handle at least two events:
-
-     * `AddTodo` → adds a new task.
-     * `RemoveTodo` → removes an existing task.
-   * It emits new states whenever the list changes.
-
-5. In the **UI**:
-
-   * Use **BlocProvider** to provide the BLoC to the widget tree.
-   * Use **BlocBuilder** to rebuild the task list when the state changes.
-   * Include a **TextField** for entering a new task.
-   * Add an **“Add” button** that dispatches the `AddTodo` event.
-   * When a task item is tapped, dispatch a `RemoveTodo` event to delete it.
-
-6. When the list is empty, display a centered message:
-
-   > “No tasks available ✨”
+### 🧱 Explanation
+- **`main.dart`** → Entry point of the Flutter app.  
+- **`bloc/`** → Contains the logic for managing tasks and app state.  
+  - `todo_bloc_bloc.dart` → Core bloc handling events and emitting states.  
+  - `todo_bloc_event.dart` → Defines all possible events (Add, Delete, Toggle).  
+  - `todo_bloc_state.dart` → Contains the app’s states (e.g., `UpdateState`).  
+- **`screen/`** → Contains the UI files such as `todo_screen.dart`.
 
 ---
 
-### 💡 **Additional Notes**
-
-* You do **not** need to save data permanently; keeping it in memory is fine.
-* You may style the UI freely — the focus is on **BLoC logic and structure**.
-* Keep your code organized and separate files properly.
-
----
-
-### 🧾 **What to Submit**
-
-* The complete Flutter project.
-* A screenshot of the running app.
-* A short explanation describing how the event (Event) flows into the BLoC and how the state (State) updates the UI.
+## ⚙️ Features
+- Add new tasks easily using the text field and button.  
+- Delete tasks with one tap.  
+- Reactive UI with Flutter BLoC state management.  
 
 ---
 
+## 🧩 Tech Stack
+- **Flutter** (UI framework)  
+- **flutter_bloc** (state management)  
+- **Dart** (programming language)
+
+---
+
+## 📸 Screenshots
+<img width="415" height="873" alt="image" src="https://github.com/user-attachments/assets/5297f0cf-bab6-47c7-8466-157c22fb24e9" />
+
+<img width="423" height="920" alt="image" src="https://github.com/user-attachments/assets/11744b3a-e468-4eba-915a-b5856a6e5d40" />
+
+<img width="411" height="870" alt="image" src="https://github.com/user-attachments/assets/5a9e02ef-5a79-4660-a0f1-a4e378392f75" />
+
+<img width="414" height="921" alt="image" src="https://github.com/user-attachments/assets/c862f782-6492-4471-8669-ddc41fe81f13" />
+
+<img width="411" height="872" alt="image" src="https://github.com/user-attachments/assets/207e3b68-6bef-47ed-ad4f-a25be851dac5" />
+
+<img width="411" height="866" alt="image" src="https://github.com/user-attachments/assets/769a4743-72c3-47a8-b843-35928f698734" />
+
+
+## 🎥 Demo Video
+
+
+https://github.com/user-attachments/assets/166476b9-973e-4362-8b4a-37545c7a7139
+
+
+
+
+
+---
+
+## 🧠 Author
+**Omar Alharbi**  
