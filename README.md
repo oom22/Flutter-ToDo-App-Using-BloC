@@ -24,6 +24,9 @@ lib/
 ```
 
 ### 🧱 Explanation
+
+- **`flow of events`** → when the user presses the (add) button, it triggers the (AddBlocEvent) and then in the TodoBlocBloc it adds the textField controller's value to the list of strings named (tasks), and clears the controller, after that, it emits the update state, and then in the screen file, it checks that the state is in update state, and then it adds a listile in the ListView.builder, and the delete works in the same way, a DeleteBlocEvent is triggered when the cancel icon is pressed, and then in TodoBlocBloc it sees it and emits an UpdateState and deletes the index that has the tile that we desire to remove
+
 - **`main.dart`** → Entry point of the Flutter app.  
 - **`bloc/`** → Contains the logic for managing tasks and app state.  
   - `todo_bloc_bloc.dart` → Core bloc handling events and emitting states.  
