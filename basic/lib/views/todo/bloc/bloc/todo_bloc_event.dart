@@ -5,6 +5,7 @@ sealed class TodoBlocEvent {}
 
 final class AddBlocEvent extends TodoBlocEvent {}
 
+// ignore: must_be_immutable
 final class DeleteBlocEvent extends TodoBlocEvent {
   int indexx;
   DeleteBlocEvent(this.indexx);
